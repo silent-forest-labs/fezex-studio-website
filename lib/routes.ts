@@ -27,7 +27,7 @@ export const ROUTE_PATHS = {
     SETTINGS: "/account/settings",
     DOWNLOADS: "/account/downloads",
   },
-  PUBLIC_PROFILE: (username: string) => `/fezex-account/user/${encodeURIComponent(username)}`,
+  PUBLIC_PROFILE: (username: string) => `/silent-forest-account/user/${encodeURIComponent(username)}`,
   TOURNAMENTS: "/arsha/tournaments",
   TEAMS: "/arsha/esports-teams",
   STREAMS: "/arsha/streams",

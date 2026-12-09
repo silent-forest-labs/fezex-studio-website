@@ -57,7 +57,7 @@ const releases: Release[] = [
         date: "December 2, 2026",
         title: "Server performance improvements",
         description:
-            "An example release entry demonstrating how Fezex Studio product updates will be presented.",
+            "An example release entry demonstrating how Silent Forest Labs product updates will be presented.",
         changes: [
             {
                 type: "Added",
@@ -149,7 +149,7 @@ export default function ChangelogPage() {
             <PageHero
                 eyebrow="CHANGELOG"
                 title="Everything that's changing."
-                description="Follow the latest releases, improvements, and fixes across Fezex Studio products. Stay up to date with what's new and what's coming next."
+                description="Follow the latest releases, improvements, and fixes across Silent Forest Labs products. Stay up to date with what's new and what's coming next."
             >
                 <LinkButton href="/game-kits" secondary>
                     Explore our products
@@ -160,7 +160,7 @@ export default function ChangelogPage() {
                 <div className="flex flex-col gap-8">
                     <SectionHeading
                         eyebrow="PRODUCT UPDATES"
-                        title="What's new at Fezex Studio."
+                        title="What's new at Silent Forest Labs."
                         description="Explore product releases, follow development progress, and discover what's changed across our software and game technologies."
                     />
 
@@ -321,7 +321,7 @@ export default function ChangelogPage() {
 
                         <p className="mt-3 leading-7 text-muted-foreground">
                             Keep up with new features, improvements, and product releases
-                            as Fezex Studio continues to build game development
+                            as Silent Forest Labs continues to build game development
                             technologies and tools.
                         </p>
 

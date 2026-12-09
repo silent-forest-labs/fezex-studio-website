@@ -1,4 +1,4 @@
-﻿import { LinkItem } from "@/types/FooterLinkItem.type";
+import { LinkItem } from "@/types/FooterLinkItem.type";
 
 
 export const footerSections: Record<
@@ -8,7 +8,7 @@ export const footerSections: Record<
     company: {
         title: "Company",
         links: [
-            { name: "About Fezex", href: "/about" },
+            { name: "About Silent Forest Labs", href: "/about" },
             { name: "Our Team", href: "/team" },
             { name: "Careers", href: "/careers" },
             { name: "Contact", href: "/contact-us" },

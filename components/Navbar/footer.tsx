@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import Link from "next/link";
 import {ROUTE_PATHS} from "@/lib/routes";
 
@@ -8,7 +8,7 @@ const NavbarFooter = () => {
             <Link href={ROUTE_PATHS.TERMS_OF_SERVICE} className="text-[11.5px] text-muted-foreground hover:text-foreground">Terms</Link>
             
             <span className="ml-auto text-[11px] text-muted-foreground/40">
-                                            © 2026 Fezex Studio
+                                            © 2026 Silent Forest Labs
                                         </span>
         </div>
     );

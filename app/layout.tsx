@@ -50,25 +50,25 @@ const dmSans = DM_Sans({
 // SEO Metadata
 export const metadata: Metadata = {
   title: {
-    default: "Fezex Studio | Game Development Software",
-    template: "%s | Fezex Studio",
+    default: "Silent Forest Labs | Game Development Software",
+    template: "%s | Silent Forest Labs",
   },
   description:
-    "Fezex Studio builds game kits, developer tools, and reusable software systems that help developers build better games.",
-  applicationName: "Fezex Studio",
+    "Silent Forest Labs builds game kits, developer tools, and reusable software systems that help developers build better games.",
+  applicationName: "Silent Forest Labs",
   manifest: "/manifest.json",
 
   openGraph: {
-    title: "Fezex Studio | Game Development Software",
+    title: "Silent Forest Labs | Game Development Software",
     description:
       "Game kits, developer tools, and reusable software systems built to simplify game development.",
-    siteName: "Fezex Studio",
+    siteName: "Silent Forest Labs",
     images: [
       {
-        url: "/fezex-social-1200x630.png",
+        url: "/silent-forest-labs-social-1200x630.png",
         width: 1200,
         height: 630,
-        alt: "Fezex Studio - Game Development Software",
+        alt: "Silent Forest Labs - Game Development Software",
       },
     ],
     locale: "en_US",
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Fezex Studio | Game Development Software",
+    title: "Silent Forest Labs | Game Development Software",
     description:
       "Game kits, developer tools, and reusable software systems for game developers.",
     images: ["/og-image.png"],

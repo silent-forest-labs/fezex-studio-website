@@ -25,7 +25,7 @@ export default function LicensesPage() {
 
                     <div className="space-y-1">
                         <p className="text-sm text-muted-foreground">
-                            Fezex Studio / Account / Licenses
+                            Silent Forest Labs / Account / Licenses
                         </p>
 
                         <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
@@ -79,7 +79,7 @@ export default function LicensesPage() {
                         </h2>
 
                         <p className="text-sm text-muted-foreground">
-                            Licenses issued for your purchased Fezex Studio products.
+                            Licenses issued for your purchased Silent Forest Labs products.
                         </p>
                     </div>
 
@@ -96,7 +96,7 @@ export default function LicensesPage() {
                         </h3>
 
                         <p className="mt-2 max-w-md text-sm leading-6 text-muted-foreground">
-                            When you purchase a Fezex Studio product,
+                            When you purchase a Silent Forest Labs product,
                             its license information will appear here.
                             You will be able to view its status and
                             manage available activations.
@@ -123,7 +123,7 @@ export default function LicensesPage() {
 
                     <p className="mt-2 text-sm leading-6 text-muted-foreground">
                         Product licenses establish your right to use
-                        purchased Fezex Studio software and development kits.
+                        purchased Silent Forest Labs software and development kits.
                         License terms, activation limits, and usage rights
                         depend on the product and its applicable license agreement.
                     </p>

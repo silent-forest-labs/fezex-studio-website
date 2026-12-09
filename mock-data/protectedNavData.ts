@@ -14,7 +14,7 @@ export const protectedNav: NavigationItem[] = [
         path: ROUTE_PATHS.ACCOUNT.DASHBOARD,
         label: "Dashboard",
         icon: LayoutDashboard,
-        description: "Overview of your Fezex Studio account",
+        description: "Overview of your Silent Forest Labs account",
     },
     {
         path: ROUTE_PATHS.ACCOUNT.LICENSES,

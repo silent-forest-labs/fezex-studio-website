@@ -201,7 +201,7 @@ export default function MainPage() {
                     transition={{ duration: 0.7, delay: 0.25 }}
                     className="mx-auto mt-7 max-w-2xl text-base leading-8 text-muted-foreground sm:text-lg"
                 >
-                    Fezex Studio builds game kits, developer tools, and
+                    Silent Forest Labs builds game kits, developer tools, and
                     hosting solutions that help developers build, deploy,
                     and operate their games.
                     Better tools. Stronger infrastructure. More time to create.
@@ -253,7 +253,7 @@ export default function MainPage() {
 
                             <div className="flex items-center gap-2 text-xs text-muted-foreground">
                                 <Code2 className="h-3.5 w-3.5" />
-                                Fezex Development
+                                Silent Forest Labs Development
                             </div>
 
                             <div className="hidden items-center gap-1 text-xs text-muted-foreground sm:flex">
@@ -386,7 +386,7 @@ export default function MainPage() {
                                     </div>
 
                                     <span className="text-[10px] font-medium uppercase tracking-wider text-muted-foreground">
-                                        FEZEX STUDIO
+                                        Silent Forest Labs
                                     </span>
                                 </div>
                             </div>
@@ -559,7 +559,7 @@ export default function MainPage() {
                                 href="/about"
                                 className="group mt-8 inline-flex items-center gap-2 text-sm font-semibold text-primary"
                             >
-                                Learn about Fezex Studio
+                                Learn about Silent Forest Labs
 
                                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                             </Link>
@@ -728,7 +728,7 @@ export default function MainPage() {
                                 href="/contact-us"
                                 className="inline-flex items-center justify-center gap-2 rounded-xl border border-border bg-background/70 px-7 py-3.5 text-sm font-semibold transition-all hover:border-primary/40 hover:bg-muted/50"
                             >
-                                Contact Fezex Studio
+                                Contact Silent Forest Labs
 
                                 <ArrowUpRight className="h-4 w-4" />
                             </Link>

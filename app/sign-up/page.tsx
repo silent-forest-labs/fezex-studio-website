@@ -1,4 +1,4 @@
-﻿
+
 "use client";
 
 import * as React from "react";
@@ -233,7 +233,7 @@ function SignUpForm() {
                             <CardDescription className="text-base">
                                 We&apos;ve processed your registration. Check your
                                 inbox for a verification link to activate your
-                                Fezex Studio account.
+                                Silent Forest Labs account.
                             </CardDescription>
                         </CardHeader>
 

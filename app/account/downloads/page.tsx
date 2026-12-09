@@ -26,7 +26,7 @@ export default function DownloadsPage() {
 
                     <div className="space-y-1">
                         <p className="text-sm text-muted-foreground">
-                            Fezex Studio / Account / Downloads
+                            Silent Forest Labs / Account / Downloads
                         </p>
 
                         <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">

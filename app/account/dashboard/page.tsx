@@ -1,4 +1,4 @@
-﻿
+
 import Link from "next/link";
 import {
     ArrowRight,
@@ -31,7 +31,7 @@ const quickActions = [
     },
     {
         title: "Customer Support",
-        description: "Get help with your Fezex Studio products.",
+        description: "Get help with your Silent Forest Labs products.",
         href: "/contact-us",
         icon: LifeBuoy,
     },
@@ -45,7 +45,7 @@ export default function DashboardPage() {
                 {/* Header */}
                 <section className="space-y-2">
                     <p className="text-sm text-muted-foreground">
-                        Fezex Studio / Account
+                        Silent Forest Labs / Account
                     </p>
 
                     <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
@@ -67,11 +67,11 @@ export default function DashboardPage() {
                         </span>
 
                         <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">
-                            Welcome to Fezex Studio.
+                            Welcome to Silent Forest Labs.
                         </h2>
 
                         <p className="text-sm leading-6 text-muted-foreground sm:text-base">
-                            Your central hub for managing your Fezex Studio
+                            Your central hub for managing your Silent Forest Labs
                             products and accessing the resources you need
                             throughout your development journey.
                         </p>

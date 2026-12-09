@@ -50,7 +50,6 @@ export const UserDropdown = ({ username, logout }: { username: string; logout: (
                             </div>
                             <div className="min-w-0">
                                 <p className="text-sm font-medium truncate">{username}</p>
-                                <p className="text-[11px] text-muted-foreground">Free plan</p>
                             </div>
                         </div>
 

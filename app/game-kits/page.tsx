@@ -49,7 +49,7 @@ export default function GameKitsPage() {
               </> : <>
                 <div className="flex flex-wrap items-center justify-between gap-3"><p className="text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">Direct commercial license</p><p className="text-lg font-semibold text-foreground">$2,000 USD</p></div>
                 <Link href="/checkout/axiomcore-v2" className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground shadow-sm shadow-primary/20 transition-all hover:-translate-y-0.5 hover:bg-primary/90">Buy AxiomCoreV2<ShoppingCart className="size-4" /></Link>
-                <a href="mailto:hello@fezexstudio.com?subject=AxiomCoreV2%20studio%20license" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary">Request a studio license<ArrowUpRight className="size-4" /></a>
+                <a href="mailto:hello@silentforestlabs.com?subject=AxiomCoreV2%20studio%20license" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary">Request a studio license<ArrowUpRight className="size-4" /></a>
               </>}
             </div>
           </div>

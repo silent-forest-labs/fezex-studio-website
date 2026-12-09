@@ -1,4 +1,4 @@
-﻿
+
 
 "use client";
 
@@ -99,7 +99,7 @@ export default function Footer() {
 
                                 <div>
                                     <h2 className="text-xl font-bold tracking-tight">
-                                        Fezex Studio
+                                        Silent Forest Labs
                                     </h2>
                                     <p className="text-xs tracking-wide text-muted-foreground">
                                         GAME TECHNOLOGY & INFRASTRUCTURE
@@ -223,7 +223,7 @@ export default function Footer() {
                         </p>
 
                         <a
-                            href="mailto:hello@fezexstudio.com"
+                            href="mailto:hello@silentforestlabs.com"
                             className="group inline-flex items-center gap-2 text-sm font-medium text-foreground transition-colors hover:text-primary"
                         >
                             <Mail className="h-4 w-4 text-primary" />
@@ -241,7 +241,7 @@ export default function Footer() {
                     {/* Copyright */}
                     <div className="space-y-1.5 text-center sm:text-left">
                         <p className="text-sm font-medium">
-                            © {year} Fezex Studio.
+                            © {year} Silent Forest Labs.
                             <span className="ml-1 font-normal text-muted-foreground">
                                 All rights reserved.
                             </span>

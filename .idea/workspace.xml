@@ -6,10 +6,9 @@
   <component name="ChangeListManager">
     <list default="true" id="6f5c7176-d23a-41b5-8b5c-7b6a09991144" name="Changes" comment=".gitignore update">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/forgot-password/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/forgot-password/page.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/layout.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/sign-in/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/sign-in/page.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/sign-up/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/sign-up/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/Navbar/Navbar.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/Navbar/Navbar.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/Navbar/userDropDown.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/Navbar/userDropDown.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fezex-studio-website.zip" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,23 +48,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.2224797079263148" />
-      <entry key="MS500" value="3.9121004097939642" />
-      <entry key="S2" value="4.67702245399339" />
-      <entry key="S5" value="4.865990105745538" />
-      <entry key="S10" value="4.932160304261203" />
-      <entry key="S30" value="4.981012520032487" />
-      <entry key="S60" value="5.13884570943316" />
-      <entry key="M2" value="6.042229062757416" />
-      <entry key="M5" value="11.217176982465388" />
-      <entry key="M10" value="20.101164152982125" />
-      <entry key="M15" value="26.07009048343501" />
-      <entry key="M30" value="35.99477993359119" />
-      <entry key="H1" value="46.062489711118594" />
-      <entry key="H2" value="58.97726854291842" />
-      <entry key="H4" value="93.58728230387717" />
-      <entry key="D1" value="276.81534567757933" />
-      <entry key="W1" value="359.38111548687857" />
+      <entry key="MS100" value="1.085418884390591" />
+      <entry key="MS500" value="2.7128804905662713" />
+      <entry key="S2" value="5.531875613004114" />
+      <entry key="S5" value="6.831849652509431" />
+      <entry key="S10" value="7.400894393412031" />
+      <entry key="S30" value="9.244012718112627" />
+      <entry key="S60" value="15.550035507748396" />
+      <entry key="M2" value="29.869004223116903" />
+      <entry key="M5" value="54.42513388048397" />
+      <entry key="M10" value="73.69221717938157" />
+      <entry key="M15" value="84.2501711690368" />
+      <entry key="M30" value="99.89109268373183" />
+      <entry key="H1" value="113.45779663402323" />
+      <entry key="H2" value="128.34839807673268" />
+      <entry key="H4" value="163.85975263054178" />
+      <entry key="D1" value="348.1662785288996" />
+      <entry key="W1" value="431.2651344534674" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -73,37 +72,37 @@
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
-      <entry key="S30" value="3.131268175238602E-201" />
-      <entry key="S60" value="5.595773561571801E-101" />
-      <entry key="M2" value="7.480490332572987E-51" />
-      <entry key="M5" value="8.903730914069886E-21" />
-      <entry key="M10" value="9.435958369512385E-11" />
-      <entry key="M15" value="2.072649595024758E-7" />
-      <entry key="M30" value="4.569720711313291E-4" />
-      <entry key="H1" value="0.024979903884992775" />
-      <entry key="H2" value="0.39576615124445613" />
-      <entry key="H4" value="2.803851539900816" />
-      <entry key="D1" value="18.246507957506388" />
-      <entry key="W1" value="25.523001363298118" />
+      <entry key="S30" value="1.0896538662431621E-203" />
+      <entry key="S60" value="3.3009905577616524E-102" />
+      <entry key="M2" value="1.8168628340526005E-51" />
+      <entry key="M5" value="5.055089584562897E-21" />
+      <entry key="M10" value="7.109915367490248E-11" />
+      <entry key="M15" value="1.7162405643048752E-7" />
+      <entry key="M30" value="4.158299790263916E-4" />
+      <entry key="H1" value="0.023828891081606088" />
+      <entry key="H2" value="0.3865406584090577" />
+      <entry key="H4" value="2.7709793025876652" />
+      <entry key="D1" value="18.210678983835425" />
+      <entry key="W1" value="25.515835738234674" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.171544806337031" />
-      <entry key="MS500" value="3.8938774415149338" />
-      <entry key="S2" value="4.671530290451862" />
-      <entry key="S5" value="4.863699833364995" />
-      <entry key="S10" value="4.93099877738405" />
-      <entry key="S30" value="4.980621055184" />
-      <entry key="S60" value="5.138638551912544" />
-      <entry key="M2" value="6.042090182148037" />
-      <entry key="M5" value="11.21701793017458" />
-      <entry key="M10" value="20.10097384068028" />
-      <entry key="M15" value="26.06985626213769" />
-      <entry key="M30" value="35.99468939239427" />
-      <entry key="H1" value="46.08651706602516" />
-      <entry key="H2" value="59.371846881365485" />
-      <entry key="H4" value="96.38959695754338" />
-      <entry key="D1" value="295.06080350201495" />
-      <entry key="W1" value="384.9039155578639" />
+      <entry key="MS100" value="0.18511235808237791" />
+      <entry key="MS500" value="2.314528400630828" />
+      <entry key="S2" value="5.401237573793229" />
+      <entry key="S5" value="6.774714132953746" />
+      <entry key="S10" value="7.371284573520004" />
+      <entry key="S30" value="9.233137469286183" />
+      <entry key="S60" value="15.540985492280425" />
+      <entry key="M2" value="29.859472014302547" />
+      <entry key="M5" value="54.41803280030631" />
+      <entry key="M10" value="73.68768894055411" />
+      <entry key="M15" value="84.2468221542917" />
+      <entry key="M30" value="99.88930633406771" />
+      <entry key="H1" value="113.47983116358441" />
+      <entry key="H2" value="128.73332704966828" />
+      <entry key="H4" value="166.6289850716898" />
+      <entry key="D1" value="366.37587113234486" />
+      <entry key="W1" value="456.78076347549285" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -117,34 +116,34 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "javascript.preferred.runtime.type.id": "node",
-    "js.debugger.nextJs.config.created.client": "true",
-    "js.debugger.nextJs.config.created.server": "true",
-    "last_opened_file_path": "F:/Development/AxiomCore/fezex-studio-website/app/account/reset-password",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_interpreter_path": "node",
-    "nodejs_package_manager_path": "npm",
-    "npm.Next.js: server-side.executor": "Run",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
-    "ts.external.directory.path": "F:\\Development\\AxiomCore\\fezex-studio-website\\node_modules\\typescript\\lib",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;js.debugger.nextJs.config.created.client&quot;: &quot;true&quot;,
+    &quot;js.debugger.nextJs.config.created.server&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;F:/FezexStudio-Development/Fezex Studios Website/fezex-studio-website&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;npm.Next.js: server-side.executor&quot;: &quot;Run&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;F:\\FezexStudio-Development\\Fezex Studios Website\\fezex-studio-website\\node_modules\\typescript\\lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="ReactDesignerToolWindowState">
     <option name="myId2Visible">
       <map>
@@ -209,7 +208,11 @@
       <workItem from="1796189946651" duration="11505000" />
       <workItem from="1796202839066" duration="5395000" />
       <workItem from="1796209579314" duration="13720000" />
-      <workItem from="1796259173041" duration="9789000" />
+      <workItem from="1796259173041" duration="10809000" />
+      <workItem from="1796385095809" duration="1249000" />
+      <workItem from="1796394937335" duration="77000" />
+      <workItem from="1796403393894" duration="1384000" />
+      <workItem from="1796841934863" duration="308000" />
     </task>
     <task id="LOCAL-00001" summary="page under development">
       <option name="closed" value="true" />

@@ -1,4 +1,4 @@
-﻿
+
 "use client";
 
 import { useEffect, useState, useRef } from "react";
@@ -160,7 +160,7 @@ const Navbar = () => {
 
                     <Link
                         href={ROUTE_PATHS.HOME}
-                        aria-label="Fezex Studio Home"
+                        aria-label="Silent Forest Labs Home"
                         className="group mr-2 flex shrink-0 items-center gap-2.5"
                     >
                         <div className="flex size-9 items-center justify-center rounded-[10px] bg-primary text-primary-foreground shadow-sm shadow-primary/25 transition-transform group-hover:scale-105">
@@ -169,7 +169,7 @@ const Navbar = () => {
 
                         <div className="flex flex-col leading-none">
                             <span className="text-[15px] font-semibold tracking-tight">
-                                Fezex Studio
+                                Silent Forest Labs
                             </span>
 
                             <span className="mt-1 text-[9px] font-medium tracking-[0.12em] text-muted-foreground">
@@ -199,7 +199,12 @@ const Navbar = () => {
 
                         {/* Authentication */}
 
-                        {!loading && (
+                        {loading ? (
+                            <div
+                                aria-hidden="true"
+                                className="hidden h-9 w-[172px] lg:block"
+                            />
+                        ) : (
                             isAuthenticated ? (
                                 <div className="hidden items-center lg:flex">
                                     <UserDropdown
@@ -420,7 +425,7 @@ const Navbar = () => {
                                 {/* Copyright */}
 
                                 <p className="mt-5 text-center text-[11px] text-muted-foreground">
-                                    © {new Date().getFullYear()} Fezex Studio.
+                                    © {new Date().getFullYear()} Silent Forest Labs.
                                     All rights reserved.
                                 </p>
                             </motion.div>

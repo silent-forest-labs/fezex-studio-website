@@ -16,7 +16,7 @@ export default function EmailVerifiedPage() {
 
                 <p className="mt-3 text-muted-foreground">
                     Your email address has been successfully verified.
-                    Your Fezex Studio account is ready.
+                    Your Silent Forest Labs account is ready.
                 </p>
 
                 <Link href={ROUTE_PATHS.ACCOUNT.DASHBOARD}>
@@ -24,7 +24,7 @@ export default function EmailVerifiedPage() {
                 </Link>
 
                 <p className="mt-5 text-sm text-muted-foreground">
-                    Welcome to Fezex Studio.
+                    Welcome to Silent Forest Labs.
                 </p>
             </div>
         </main>

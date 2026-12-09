@@ -136,7 +136,7 @@ export default function ServicesPage() {
 
                         <p className="mt-3 leading-7 text-muted-foreground">
                             Tell us about your project, hosting requirements, and
-                            infrastructure needs. Let's discuss how Fezex Studio can
+                            infrastructure needs. Let's discuss how Silent Forest Labs can
                             support your game.
                         </p>
 
